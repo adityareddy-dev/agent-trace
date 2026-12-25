@@ -371,7 +371,6 @@ def _response_server_attributes(
     """
     attrs: dict[str, Any] = {}
     for key, attr in (
-        ("response_id", _SEMCONV_RESPONSE_ID),
         ("response_model", _SEMCONV_RESPONSE_MODEL),
     ):
         value = resp_data.get(key)
